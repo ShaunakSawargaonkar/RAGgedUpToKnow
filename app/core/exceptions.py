@@ -1,3 +1,19 @@
+"""
+This file defines custom HTTP exceptions for the API.
+
+It provides standardized error responses with appropriate status codes.
+
+Classes:
+
+- UnauthorizedError: 401 for authentication failures.
+
+- DocumentNotFoundError: 404 for missing documents.
+
+- PDFProcessingError: 422 for PDF processing issues.
+
+Use: Standardizes error handling across the API.
+"""
+
 from fastapi import HTTPException, status
 
 

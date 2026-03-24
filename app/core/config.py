@@ -1,3 +1,15 @@
+"""
+This file manages environment configuration for the application.
+
+It defines a Settings class using Pydantic for loading and validating configuration from environment variables.
+
+Classes:
+
+- Settings: Pydantic model for all app settings (Supabase, Pinecone, Google API, etc.).
+
+Use: Centralizes configuration management, ensuring all settings are properly typed and validated.
+"""
+
 from pydantic_settings import BaseSettings, SettingsConfigDict
 
 

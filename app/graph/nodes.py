@@ -1,3 +1,17 @@
+"""
+This file defines individual nodes in the RAG workflow.
+
+It contains functions for retrieval and generation steps.
+
+Functions:
+
+- retrieve: Queries vector store for relevant chunks.
+
+- generate: Uses LLM to generate answer from chunks.
+
+Use: Implements the core logic of the RAG pipeline as graph nodes.
+"""
+
 from langchain_core.messages import HumanMessage, SystemMessage
 
 from app.core.clients import get_llm

@@ -1,4 +1,14 @@
 """
+This file is a debugging utility for JWT token validation.
+
+It inspects token headers, claims, expiration, and verifies signatures against the Supabase JWT secret.
+
+Methods: None (standalone CLI script).
+
+Use: Helps diagnose JWT authentication issues by running from command line with a token.
+"""
+
+"""
 Run this to diagnose your JWT issue:
     python debug_jwt.py <your_access_token>
 """

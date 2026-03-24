@@ -1,3 +1,15 @@
+"""
+This file defines the FastAPI router for document query endpoints.
+
+It provides an endpoint for querying documents using the RAG pipeline.
+
+Methods:
+
+- query_document: Processes a query against a specific document and returns an answer with sources.
+
+Use: Allows users to ask questions about uploaded documents and get AI-generated answers.
+"""
+
 from uuid import UUID
 
 from fastapi import APIRouter, Depends

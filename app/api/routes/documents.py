@@ -1,3 +1,17 @@
+"""
+This file defines the FastAPI router for document-related endpoints.
+
+It provides endpoints for uploading PDF documents and listing user documents.
+
+Methods:
+
+- upload_document: Handles PDF upload, validates file type and size, and processes the document.
+
+- list_documents: Returns a list of documents for the current user.
+
+Use: Exposes REST API endpoints for document management in the RAG application.
+"""
+
 from fastapi import APIRouter, Depends, File, Query, UploadFile, status
 
 from app.api.deps import get_current_user, get_document_usecase

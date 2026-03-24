@@ -1,3 +1,21 @@
+"""
+This file defines abstract protocols/interfaces for services.
+
+It provides contracts that allow service implementations to be swapped.
+
+Protocols:
+
+- PDFParser: Interface for PDF parsing.
+
+- FileStorage: Interface for file storage.
+
+- VectorStore: Interface for vector operations.
+
+- DocumentRepository: Interface for document metadata.
+
+Use: Enables dependency injection and abstraction of service implementations.
+"""
+
 """Abstract service interfaces.
 
 Define what each service can do, not how it does it.

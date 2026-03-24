@@ -1,3 +1,21 @@
+"""
+This file provides lazy-initialized, cached client management for external services.
+
+It defines functions to get singleton instances of Supabase, Pinecone, Google, and LLM clients.
+
+Functions:
+
+- get_supabase(): Returns Supabase client.
+
+- get_pinecone_index(): Returns Pinecone index.
+
+- get_google_client(): Returns Google GenAI client.
+
+- get_llm(): Returns Gemini LLM model.
+
+Use: Ensures efficient, thread-safe access to external service clients.
+"""
+
 """Lazy-initialised, process-level cached clients shared across all services."""
 
 from functools import lru_cache

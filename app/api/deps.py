@@ -1,3 +1,17 @@
+"""
+This file provides dependency injection functions for FastAPI routes.
+
+It handles authentication and service injection for route handlers.
+
+Functions:
+
+- get_current_user(): Extracts and validates JWT token for user authentication.
+
+- get_document_usecase(): Assembles and returns the DocumentUseCase instance.
+
+Use: Enables dependency injection in FastAPI routes for authentication and business logic.
+"""
+
 import logging
 
 from fastapi import Depends

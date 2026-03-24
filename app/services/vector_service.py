@@ -1,3 +1,21 @@
+"""
+This file contains the VectorService class, which handles vector embeddings and vector database operations.
+
+It uses Google GenAI for embedding text chunks and Pinecone for storing and querying vectors.
+
+Methods:
+
+- _embed: Embeds a batch of texts using Google GenAI API.
+
+- upsert_chunks: Embeds text chunks and stores them in Pinecone with document namespace.
+
+- search: Queries for top-K similar chunks in a document namespace.
+
+- delete: Deletes all vectors in a document's namespace.
+
+Use: Provides vector search functionality for retrieving relevant document chunks in the RAG system.
+"""
+
 from pinecone.exceptions import NotFoundException
 
 from app.core.clients import get_google_client, get_pinecone_index

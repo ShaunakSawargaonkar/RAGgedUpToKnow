@@ -1,3 +1,21 @@
+"""
+This file implements file storage service using Supabase.
+
+It handles uploading and deleting PDF files.
+
+Classes:
+
+- StorageService: Implements FileStorage protocol.
+
+Methods:
+
+- upload: Stores file bytes to Supabase Storage.
+
+- delete: Removes file from Supabase Storage.
+
+Use: Manages persistent storage of uploaded PDF documents.
+"""
+
 from app.core.clients import get_supabase
 
 

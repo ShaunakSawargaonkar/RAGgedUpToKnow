@@ -1,3 +1,15 @@
+"""
+This file sets up the main FastAPI application for the RAG Study Assistant.
+
+It configures CORS middleware, includes routers for document and query endpoints, and provides a health check.
+
+Methods:
+
+- health(): Returns a health status dictionary.
+
+Use: Entry point for the web API, handling requests for document uploads and queries.
+"""
+
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 

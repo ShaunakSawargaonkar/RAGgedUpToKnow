@@ -1,3 +1,27 @@
+"""
+This file implements document metadata repository using Supabase.
+
+It manages document records in the database.
+
+Classes:
+
+- DocumentService: Implements DocumentRepository protocol.
+
+Methods:
+
+- create: Inserts new document record.
+
+- get: Retrieves document by ID.
+
+- list_by_user: Lists documents for a user.
+
+- delete_by_id: Deletes document by ID.
+
+- delete_by_user: Deletes all documents for a user.
+
+Use: Persists and retrieves document metadata.
+"""
+
 from app.core.clients import get_supabase
 from app.models.document import DocumentResponse
 

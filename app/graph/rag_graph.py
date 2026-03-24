@@ -1,3 +1,15 @@
+"""
+This file defines the compiled Langgraph pipeline for RAG.
+
+It chains the retrieve and generate nodes into a workflow.
+
+Classes/Instances:
+
+- rag_graph: Compiled StateGraph instance.
+
+Use: Orchestrates the RAG process from query to answer.
+"""
+
 from langgraph.graph import END, StateGraph
 
 from app.graph.nodes import generate, retrieve

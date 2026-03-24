@@ -1,3 +1,23 @@
+"""
+This file contains the DocumentUseCase class, which orchestrates all operations involving documents.
+
+It coordinates between PDF parsing, file storage, vector storage, and document repository services.
+
+Methods:
+
+- __init__: Initializes the use case with required services.
+
+- upload: Parses, stores, embeds, and registers a PDF document.
+
+- list: Lists all documents for a user.
+
+- delete_one: Deletes a single document from all stores.
+
+- delete_all: Deletes all documents for a user and returns the count.
+
+Use: Handles business logic for document management in the RAG system.
+"""
+
 import uuid
 
 from app.models.document import DocumentResponse

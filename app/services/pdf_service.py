@@ -1,3 +1,19 @@
+"""
+This file implements PDF parsing and chunking service.
+
+It extracts text from PDFs and splits it into chunks.
+
+Classes:
+
+- PDFService: Implements PDFParser protocol.
+
+Methods:
+
+- extract_chunks: Parses PDF and returns text chunks.
+
+Use: Processes uploaded PDF files into text chunks for embedding.
+"""
+
 import fitz  # PyMuPDF
 from langchain_text_splitters import RecursiveCharacterTextSplitter
 
